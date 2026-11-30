@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived (2026-11-30).** The glinet4 project is no longer maintained, and this repository is read-only. For a Python client for GL.iNet firmware 4.x routers, use [gli4py](https://github.com/HarvsG/gli4py).
+
 <p align="center">
   <img alt="glinet4" src="https://raw.githubusercontent.com/glinet4/branding/main/assets/logo_universal.png" width="300">
 </p>
